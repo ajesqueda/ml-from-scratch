@@ -18,6 +18,7 @@ Each folder is self-contained, with its own README, code and tests.
 | [Eigenvalues and eigenvectors](eigen/) | 2×2 eigenvalues from trace and det (exact when clean), eigenvectors with the swap-and-negate rule, rotations, shears and repeated eigenvalues, power iteration for λ₁ | DX601 Week 12 |
 | [Markov chains](markov/) | Exact steady states (swap-and-flip, normalize by the sum), chains that never settle, how fast a chain forgets its start (\|λ₂\|), Aᵏy from eigen-pieces, eigenvalue rules for A², A + cI, cA, A⁻¹ | DX601 Week 12 |
 | [PCA](pca/) | PCA from the covariance matrix with its invariants checked on random data, how many components, why units matter, coordinates and reconstruction error, random projection, two-class LDA | DX601 Week 13 |
+| [Choosing a loss](losses/) | MSE, MAE, RMSE, Huber and cross-entropy written out; the constant each prefers (mean, median, Huber's); ERM by search, gradient descent and the normal equation; where the 2/n comes from; the step-size limit 2/λ_max; parameters vs flexibility | DX601 Week 14 |
 
 ## Run it
 
